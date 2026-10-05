@@ -1,0 +1,27 @@
+{
+ "version": "damage-unet-1.0.0",
+ "n_train": 3000,
+ "train_seconds": 314,
+ "device": "mps",
+ "n_test": 400,
+ "parameters": 118375,
+ "model": {
+  "damage_iou": 0.673,
+  "part_pixel_accuracy": 0.99,
+  "damaged_parts_found": "647/669",
+  "false_findings": 52,
+  "severity_mae": 0.038
+ },
+ "baseline": {
+  "name": "brightness far from the part's median (given the true part map)",
+  "damage_iou": 0.437,
+  "severity_mae_constant_guess": 0.0723
+ },
+ "confidence": {
+  "threshold": 0.75,
+  "low_confidence_findings": 62,
+  "of_which_false": 11,
+  "confident_findings": 637,
+  "confident_of_which_false": 41
+ }
+}
